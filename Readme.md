@@ -1,7 +1,8 @@
-#Readme
-# Markdown
-##
-### Markdown
+# Markdown practice
+
+Markdown syntax exercise from the start of a 2023 course: fenced code blocks with syntax highlighting for many languages, plus tables in [src/Övning2.md](src/%C3%96vning2.md). The Java project in `src/main` is an empty Maven template.
+
+## Code blocks
 
 ```javascript
 function test() {
@@ -137,17 +138,5 @@ p {
 ```xml
 <test>
  <test>test</test>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+</test>
+```
